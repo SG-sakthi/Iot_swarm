@@ -1,0 +1,28 @@
+services:
+  ns2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ns2-build
+    volumes:
+      - ./ns-allinone-2.35:/opt/ns-allinone-2.35
+      - ./simulations:/home/simulations
+      - ./results:/home/results
+      - ./scripts:/home/scripts
+      - ./stage5_energy_resilience.tcl:/home/stage5_energy_resilience.tcl:ro
+    working_dir: /opt/ns-allinone-2.35
+    environment:
+      - NS2_DIR=/opt/ns-allinone-2.35
+      - TCL_DIR=/opt/ns-allinone-2.35/tcl8.5.10
+      - TK_DIR=/opt/ns-allinone-2.35/tk8.5.10
+      - OTCL_DIR=/opt/ns-allinone-2.35/otcl-1.14
+      - TCLCL_DIR=/opt/ns-allinone-2.35/tclcl-1.20
+      - NS_DIR=/opt/ns-allinone-2.35/ns-2.35
+      - NAM_DIR=/opt/ns-allinone-2.35/nam-1.15
+      - PATH=/opt/ns-allinone-2.35/tcl8.5.10/bin:/opt/ns-allinone-2.35/otcl-1.14/bin:/opt/ns-allinone-2.35/tclcl-1.20/bin:/opt/ns-allinone-2.35/ns-2.35:/opt/ns-allinone-2.35/nam-1.15:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+      - LD_LIBRARY_PATH=/opt/ns-allinone-2.35/tcl8.5.10/lib:/opt/ns-allinone-2.35/tk8.5.10/lib:/opt/ns-allinone-2.35/otcl-1.14:/opt/ns-allinone-2.35/tclcl-1.20
+      - TCL_LIBRARY=/opt/ns-allinone-2.35/tcl8.5.10/lib/tcl8.5
+      - TK_LIBRARY=/opt/ns-allinone-2.35/tk8.5.10/lib/tk8.5
+    stdin_open: true
+    tty: true
+    command: /bin/bash

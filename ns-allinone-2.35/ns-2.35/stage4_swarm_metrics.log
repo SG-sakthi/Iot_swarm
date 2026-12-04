@@ -1,0 +1,201 @@
+# Stage 4 Swarm Coordination Metrics Log
+# Format: METRIC time=<t> node=<n> leader=<l> neighbors=<c> distance=<d> state=<s>
+# Additional events: SWARM_NEIGHBORS, SWARM_ELECTION, SWARM_LEADER_CHANGE, SWARM_HEARTBEAT, SWARM_MEMBER_UPDATE, SWARM_MOVE
+SWARM_NEIGHBORS time=2 node=0 neighbors=1
+SWARM_NEIGHBORS time=2 node=1 neighbors=2
+SWARM_NEIGHBORS time=2 node=2 neighbors=3
+SWARM_NEIGHBORS time=2 node=3 neighbors=1
+SWARM_NEIGHBORS time=2 node=4 neighbors=1
+METRIC time=2 node=0 leader=-1 neighbors=1 distance=0 state=member
+METRIC time=2 node=1 leader=-1 neighbors=2 distance=0 state=member
+METRIC time=2 node=2 leader=-1 neighbors=3 distance=0 state=member
+METRIC time=2 node=3 leader=-1 neighbors=1 distance=0 state=member
+METRIC time=2 node=4 leader=-1 neighbors=1 distance=0 state=member
+SWARM_NEIGHBORS time=3 node=0 neighbors=1
+SWARM_NEIGHBORS time=3 node=1 neighbors=2
+SWARM_NEIGHBORS time=3 node=2 neighbors=3
+SWARM_NEIGHBORS time=3 node=3 neighbors=1
+SWARM_NEIGHBORS time=3 node=4 neighbors=1
+SWARM_ELECTION time=3 leader=2 score=3
+SWARM_NEIGHBORS time=4 node=0 neighbors=1
+SWARM_NEIGHBORS time=4 node=1 neighbors=2
+SWARM_NEIGHBORS time=4 node=2 neighbors=3
+SWARM_NEIGHBORS time=4 node=3 neighbors=1
+SWARM_NEIGHBORS time=4 node=4 neighbors=1
+SWARM_HEARTBEAT time=4 leader=2
+SWARM_MEMBER_UPDATE time=4 node=0 leader=2
+SWARM_MEMBER_UPDATE time=4 node=1 leader=2
+SWARM_MEMBER_UPDATE time=4 node=3 leader=2
+SWARM_MEMBER_UPDATE time=4 node=4 leader=2
+METRIC time=4 node=0 leader=2 neighbors=1 distance=180.94456243039468 state=member
+METRIC time=4 node=1 leader=2 neighbors=2 distance=106.82953122344411 state=member
+METRIC time=4 node=2 leader=2 neighbors=3 distance=0 state=leader
+METRIC time=4 node=3 leader=2 neighbors=1 distance=111.80339887498948 state=member
+METRIC time=4 node=4 leader=2 neighbors=1 distance=100.0 state=member
+SWARM_NEIGHBORS time=5 node=0 neighbors=1
+SWARM_NEIGHBORS time=5 node=1 neighbors=2
+SWARM_NEIGHBORS time=5 node=2 neighbors=3
+SWARM_NEIGHBORS time=5 node=3 neighbors=1
+SWARM_NEIGHBORS time=5 node=4 neighbors=1
+SWARM_MOVE time=5 node=0 target_leader=2 old_x=129.05543641044437 old_y=200 new_x=149.0424133557286 new_y=199.27836810722005
+SWARM_MOVE time=5 node=1 target_leader=2 old_x=219.02609722557364 old_y=262.68406481704915 new_x=234.71455021459971 new_y=250.27953166133875
+SWARM_MOVE time=5 node=3 target_leader=2 old_x=400 old_y=250 new_x=382.86995970674991 new_y=239.67712639079463
+SWARM_MOVE time=5 node=4 target_leader=2 old_x=300 old_y=100 new_x=301.3650516849263 new_y=119.95336146862176
+SWARM_NEIGHBORS time=6 node=0 neighbors=1
+SWARM_NEIGHBORS time=6 node=1 neighbors=2
+SWARM_NEIGHBORS time=6 node=2 neighbors=3
+SWARM_NEIGHBORS time=6 node=3 neighbors=1
+SWARM_NEIGHBORS time=6 node=4 neighbors=1
+SWARM_ELECTION time=6 leader=2 score=3
+SWARM_HEARTBEAT time=6 leader=2
+SWARM_MEMBER_UPDATE time=6 node=0 leader=2
+SWARM_MEMBER_UPDATE time=6 node=1 leader=2
+SWARM_MEMBER_UPDATE time=6 node=3 leader=2
+SWARM_MEMBER_UPDATE time=6 node=4 leader=2
+METRIC time=6 node=0 leader=2 neighbors=1 distance=179.44486541479452 state=member
+METRIC time=6 node=1 leader=2 neighbors=2 distance=116.47149659532558 state=member
+METRIC time=6 node=2 leader=2 neighbors=3 distance=0 state=leader
+METRIC time=6 node=3 leader=2 neighbors=1 distance=102.79946781189267 state=member
+METRIC time=6 node=4 leader=2 neighbors=1 distance=82.585258436097163 state=member
+SWARM_NEIGHBORS time=7 node=0 neighbors=1
+SWARM_NEIGHBORS time=7 node=1 neighbors=2
+SWARM_NEIGHBORS time=7 node=2 neighbors=3
+SWARM_NEIGHBORS time=7 node=3 neighbors=1
+SWARM_NEIGHBORS time=7 node=4 neighbors=1
+SWARM_NEIGHBORS time=8 node=0 neighbors=1
+SWARM_NEIGHBORS time=8 node=1 neighbors=2
+SWARM_NEIGHBORS time=8 node=2 neighbors=3
+SWARM_NEIGHBORS time=8 node=3 neighbors=1
+SWARM_NEIGHBORS time=8 node=4 neighbors=1
+SWARM_HEARTBEAT time=8 leader=2
+SWARM_MEMBER_UPDATE time=8 node=0 leader=2
+SWARM_MEMBER_UPDATE time=8 node=1 leader=2
+SWARM_MEMBER_UPDATE time=8 node=3 leader=2
+SWARM_MEMBER_UPDATE time=8 node=4 leader=2
+METRIC time=8 node=0 leader=2 neighbors=1 distance=184.61975631628098 state=member
+METRIC time=8 node=1 leader=2 neighbors=2 distance=126.38805707200741 state=member
+METRIC time=8 node=2 leader=2 neighbors=3 distance=0 state=leader
+METRIC time=8 node=3 leader=2 neighbors=1 distance=92.246214247710398 state=member
+METRIC time=8 node=4 leader=2 neighbors=1 distance=91.564997627009177 state=member
+SWARM_NEIGHBORS time=9 node=0 neighbors=1
+SWARM_NEIGHBORS time=9 node=1 neighbors=3
+SWARM_NEIGHBORS time=9 node=2 neighbors=3
+SWARM_NEIGHBORS time=9 node=3 neighbors=2
+SWARM_NEIGHBORS time=9 node=4 neighbors=1
+SWARM_ELECTION time=9 leader=2 score=3
+SWARM_MOVE time=9 node=0 target_leader=2 old_x=152.10402951309962 old_y=198.05281759300357 new_x=171.78999796861768 new_y=194.52257029736714
+SWARM_MOVE time=9 node=1 target_leader=2 old_x=234.60200787550954 old_y=250.37900679866598 new_x=249.84122930059513 new_y=237.42655026111248
+SWARM_MOVE time=9 node=3 target_leader=2 old_x=383.27293002270619 old_y=239.91996362694027 new_x=372.35950706411649 new_y=223.15997558019851
+SWARM_MOVE time=9 node=4 target_leader=2 old_x=269.76125994835627 old_y=88.230093929485804 new_x=282.64621501905339 new_y=103.52643116511568
+SWARM_NEIGHBORS time=10 node=0 neighbors=1
+SWARM_NEIGHBORS time=10 node=1 neighbors=3
+SWARM_NEIGHBORS time=10 node=2 neighbors=3
+SWARM_NEIGHBORS time=10 node=3 neighbors=2
+SWARM_NEIGHBORS time=10 node=4 neighbors=1
+SWARM_HEARTBEAT time=10 leader=2
+SWARM_MEMBER_UPDATE time=10 node=0 leader=2
+SWARM_MEMBER_UPDATE time=10 node=1 leader=2
+SWARM_MEMBER_UPDATE time=10 node=3 leader=2
+SWARM_MEMBER_UPDATE time=10 node=4 leader=2
+METRIC time=10 node=0 leader=2 neighbors=1 distance=188.51130304904063 state=member
+METRIC time=10 node=1 leader=2 neighbors=3 distance=136.17661622826671 state=member
+METRIC time=10 node=2 leader=2 neighbors=3 distance=0 state=leader
+METRIC time=10 node=3 leader=2 neighbors=2 distance=86.719324301577942 state=member
+METRIC time=10 node=4 leader=2 neighbors=1 distance=96.999953459691937 state=member
+SWARM_NEIGHBORS time=11 node=0 neighbors=1
+SWARM_NEIGHBORS time=11 node=1 neighbors=3
+SWARM_NEIGHBORS time=11 node=2 neighbors=3
+SWARM_NEIGHBORS time=11 node=3 neighbors=2
+SWARM_NEIGHBORS time=11 node=4 neighbors=1
+SWARM_NEIGHBORS time=12 node=0 neighbors=2
+SWARM_NEIGHBORS time=12 node=1 neighbors=2
+SWARM_NEIGHBORS time=12 node=2 neighbors=2
+SWARM_NEIGHBORS time=12 node=3 neighbors=2
+SWARM_NEIGHBORS time=12 node=4 neighbors=2
+SWARM_ELECTION time=12 leader=4 score=2
+SWARM_LEADER_CHANGE time=12 old=2 new=4
+SWARM_HEARTBEAT time=12 leader=4
+SWARM_MEMBER_UPDATE time=12 node=0 leader=4
+SWARM_MEMBER_UPDATE time=12 node=1 leader=4
+SWARM_MEMBER_UPDATE time=12 node=2 leader=4
+SWARM_MEMBER_UPDATE time=12 node=3 leader=4
+METRIC time=12 node=0 leader=4 neighbors=2 distance=147.38705863873054 state=member
+METRIC time=12 node=1 leader=4 neighbors=2 distance=158.10762422831101 state=member
+METRIC time=12 node=2 leader=4 neighbors=2 distance=89.262039805486495 state=member
+METRIC time=12 node=3 leader=4 neighbors=2 distance=160.60678229211007 state=member
+METRIC time=12 node=4 leader=4 neighbors=2 distance=0 state=leader
+SWARM_NEIGHBORS time=13 node=0 neighbors=2
+SWARM_NEIGHBORS time=13 node=1 neighbors=2
+SWARM_NEIGHBORS time=13 node=2 neighbors=2
+SWARM_NEIGHBORS time=13 node=3 neighbors=2
+SWARM_NEIGHBORS time=13 node=4 neighbors=2
+SWARM_MOVE time=13 node=0 target_leader=4 old_x=171.78999796861768 old_y=194.52257029736714 new_x=187.15501714398573 new_y=181.7195946377569
+SWARM_MOVE time=13 node=1 target_leader=4 old_x=252.65024865448862 old_y=257.25875996082135 new_x=256.37601461535837 new_y=237.60885746730185
+SWARM_MOVE time=13 node=2 target_leader=4 old_x=358.92923195667424 old_y=141.07076804332536 new_x=341.02672115765478 new_y=132.15448478789929
+SWARM_MOVE time=13 node=3 target_leader=4 old_x=366.87292037389329 old_y=231.36760518715255 new_x=355.8539735562253 new_y=214.67680499574757
+SWARM_NEIGHBORS time=14 node=0 neighbors=2
+SWARM_NEIGHBORS time=14 node=1 neighbors=2
+SWARM_NEIGHBORS time=14 node=2 neighbors=2
+SWARM_NEIGHBORS time=14 node=3 neighbors=2
+SWARM_NEIGHBORS time=14 node=4 neighbors=2
+SWARM_HEARTBEAT time=14 leader=4
+SWARM_MEMBER_UPDATE time=14 node=0 leader=4
+SWARM_MEMBER_UPDATE time=14 node=1 leader=4
+SWARM_MEMBER_UPDATE time=14 node=2 leader=4
+SWARM_MEMBER_UPDATE time=14 node=3 leader=4
+METRIC time=14 node=0 leader=4 neighbors=2 distance=135.5630178694673 state=member
+METRIC time=14 node=1 leader=4 neighbors=2 distance=154.56531767885122 state=member
+METRIC time=14 node=2 leader=4 neighbors=2 distance=88.910808948610963 state=member
+METRIC time=14 node=3 leader=4 neighbors=2 distance=155.52725667325933 state=member
+METRIC time=14 node=4 leader=4 neighbors=2 distance=0 state=leader
+SWARM_NEIGHBORS time=15 node=0 neighbors=2
+SWARM_NEIGHBORS time=15 node=1 neighbors=3
+SWARM_NEIGHBORS time=15 node=2 neighbors=3
+SWARM_NEIGHBORS time=15 node=3 neighbors=2
+SWARM_NEIGHBORS time=15 node=4 neighbors=2
+SWARM_ELECTION time=15 leader=2 score=3
+SWARM_LEADER_CHANGE time=15 old=4 new=2
+SWARM_NEIGHBORS time=16 node=0 neighbors=2
+SWARM_NEIGHBORS time=16 node=1 neighbors=4
+SWARM_NEIGHBORS time=16 node=2 neighbors=3
+SWARM_NEIGHBORS time=16 node=3 neighbors=2
+SWARM_NEIGHBORS time=16 node=4 neighbors=3
+SWARM_HEARTBEAT time=16 leader=2
+SWARM_MEMBER_UPDATE time=16 node=0 leader=2
+SWARM_MEMBER_UPDATE time=16 node=1 leader=2
+SWARM_MEMBER_UPDATE time=16 node=3 leader=2
+SWARM_MEMBER_UPDATE time=16 node=4 leader=2
+METRIC time=16 node=0 leader=2 neighbors=2 distance=170.59808129680567 state=member
+METRIC time=16 node=1 leader=2 neighbors=4 distance=141.20860172467087 state=member
+METRIC time=16 node=2 leader=2 neighbors=3 distance=0 state=leader
+METRIC time=16 node=3 leader=2 neighbors=2 distance=85.70494000432781 state=member
+METRIC time=16 node=4 leader=2 neighbors=3 distance=94.877387791462013 state=member
+SWARM_NEIGHBORS time=17 node=0 neighbors=2
+SWARM_NEIGHBORS time=17 node=1 neighbors=3
+SWARM_NEIGHBORS time=17 node=2 neighbors=3
+SWARM_NEIGHBORS time=17 node=3 neighbors=2
+SWARM_NEIGHBORS time=17 node=4 neighbors=2
+SWARM_MOVE time=17 node=0 target_leader=2 old_x=188.53400155231881 old_y=185.16940959879278 new_x=207.43112192696623 new_y=178.61968887603783
+SWARM_MOVE time=17 node=1 target_leader=2 old_x=257.52669857255711 old_y=244.63117320671628 new_x=269.47284604982298 new_y=228.59092506488835
+SWARM_MOVE time=17 node=3 target_leader=2 old_x=356.0654132666358 old_y=215.03254777267674 new_x=352.53677234032978 new_y=195.34629131764703
+SWARM_MOVE time=17 node=4 target_leader=2 old_x=252.93389534671118 old_y=91.13279808278611 new_x=271.06460653802986 new_y=99.575387241154033
+SWARM_NEIGHBORS time=18 node=0 neighbors=2
+SWARM_NEIGHBORS time=18 node=1 neighbors=4
+SWARM_NEIGHBORS time=18 node=2 neighbors=3
+SWARM_NEIGHBORS time=18 node=3 neighbors=2
+SWARM_NEIGHBORS time=18 node=4 neighbors=3
+SWARM_ELECTION time=18 leader=1 score=4
+SWARM_LEADER_CHANGE time=18 old=2 new=1
+SWARM_HEARTBEAT time=18 leader=1
+SWARM_MEMBER_UPDATE time=18 node=0 leader=1
+SWARM_MEMBER_UPDATE time=18 node=2 leader=1
+SWARM_MEMBER_UPDATE time=18 node=3 leader=1
+SWARM_MEMBER_UPDATE time=18 node=4 leader=1
+METRIC time=18 node=0 leader=1 neighbors=2 distance=88.462475824292596 state=member
+METRIC time=18 node=1 leader=1 neighbors=4 distance=0 state=leader
+METRIC time=18 node=2 leader=1 neighbors=3 distance=139.09812695761087 state=member
+METRIC time=18 node=3 leader=1 neighbors=2 distance=99.69563971386097 state=member
+METRIC time=18 node=4 leader=1 neighbors=3 distance=148.4504415977849 state=member
+# Simulation completed
+# Total elections: 6
+# Total leader changes: 3

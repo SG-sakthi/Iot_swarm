@@ -1,0 +1,7 @@
+# Stage 5 machine-readable energy and resilience metrics
+# Format: EVENT time=<t> key=value ...
+ENERGY_INIT time=0 node=0 energy=100.0
+ENERGY_INIT time=0 node=1 energy=100.0
+ENERGY_INIT time=0 node=2 energy=28.0
+ENERGY_INIT time=0 node=3 energy=100.0
+ENERGY_INIT time=0 node=4 energy=100.0

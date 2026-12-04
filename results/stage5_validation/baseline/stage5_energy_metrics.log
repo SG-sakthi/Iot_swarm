@@ -1,0 +1,406 @@
+# Stage 5 machine-readable energy and resilience metrics
+# Format: EVENT time=<t> key=value ...
+ENERGY_INIT time=0 node=0 energy=100.0
+ENERGY_INIT time=0 node=1 energy=100.0
+ENERGY_INIT time=0 node=2 energy=28.0
+ENERGY_INIT time=0 node=3 energy=100.0
+ENERGY_INIT time=0 node=4 energy=100.0
+ENERGY_UPDATE time=1 node=0 energy=97.5 consumption=2.5
+ENERGY_UPDATE time=1 node=1 energy=98.0 consumption=2.0
+ENERGY_UPDATE time=1 node=2 energy=25.0 consumption=3.0
+ENERGY_UPDATE time=1 node=3 energy=98.0 consumption=2.0
+ENERGY_UPDATE time=1 node=4 energy=97.5 consumption=2.5
+METRIC time=1 node=0 energy=97.5 alive=1 leader=-1 neighbors=0 state=member
+METRIC time=1 node=1 energy=98.0 alive=1 leader=-1 neighbors=0 state=member
+METRIC time=1 node=2 energy=25.0 alive=1 leader=-1 neighbors=0 state=member
+METRIC time=1 node=3 energy=98.0 alive=1 leader=-1 neighbors=0 state=member
+METRIC time=1 node=4 energy=97.5 alive=1 leader=-1 neighbors=0 state=member
+ENERGY_UPDATE time=1.5 node=0 energy=95.0 consumption=2.5
+ENERGY_UPDATE time=1.5 node=1 energy=96.0 consumption=2.0
+ENERGY_UPDATE time=1.5 node=2 energy=22.0 consumption=3.0
+ENERGY_UPDATE time=1.5 node=3 energy=96.0 consumption=2.0
+ENERGY_UPDATE time=1.5 node=4 energy=95.0 consumption=2.5
+ENERGY_UPDATE time=2 node=0 energy=92.5 consumption=2.5
+ENERGY_UPDATE time=2 node=1 energy=94.0 consumption=2.0
+ENERGY_UPDATE time=2 node=2 energy=19.0 consumption=3.0
+ENERGY_UPDATE time=2 node=3 energy=94.0 consumption=2.0
+ENERGY_UPDATE time=2 node=4 energy=92.5 consumption=2.5
+SWARM_NEIGHBORS time=2 node=0 neighbors=1 alive=1
+SWARM_NEIGHBORS time=2 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=2 node=2 neighbors=3 alive=1
+SWARM_NEIGHBORS time=2 node=3 neighbors=1 alive=1
+SWARM_NEIGHBORS time=2 node=4 neighbors=1 alive=1
+METRIC time=2 node=0 energy=92.5 alive=1 leader=-1 neighbors=1 state=member
+METRIC time=2 node=1 energy=94.0 alive=1 leader=-1 neighbors=2 state=member
+METRIC time=2 node=2 energy=19.0 alive=1 leader=-1 neighbors=3 state=member
+METRIC time=2 node=3 energy=94.0 alive=1 leader=-1 neighbors=1 state=member
+METRIC time=2 node=4 energy=92.5 alive=1 leader=-1 neighbors=1 state=member
+ENERGY_UPDATE time=2.5 node=0 energy=90.0 consumption=2.5
+ENERGY_UPDATE time=2.5 node=1 energy=92.0 consumption=2.0
+ENERGY_UPDATE time=2.5 node=2 energy=16.0 consumption=3.0
+ENERGY_UPDATE time=2.5 node=3 energy=92.0 consumption=2.0
+ENERGY_UPDATE time=2.5 node=4 energy=90.0 consumption=2.5
+ENERGY_UPDATE time=3 node=0 energy=87.5 consumption=2.5
+ENERGY_UPDATE time=3 node=1 energy=90.0 consumption=2.0
+ENERGY_UPDATE time=3 node=2 energy=13.0 consumption=3.0
+ENERGY_UPDATE time=3 node=3 energy=90.0 consumption=2.0
+ENERGY_UPDATE time=3 node=4 energy=87.5 consumption=2.5
+SWARM_NEIGHBORS time=3 node=0 neighbors=1 alive=1
+SWARM_NEIGHBORS time=3 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=3 node=2 neighbors=3 alive=1
+SWARM_NEIGHBORS time=3 node=3 neighbors=1 alive=1
+SWARM_NEIGHBORS time=3 node=4 neighbors=1 alive=1
+SWARM_ELECTION time=3 leader=2 score=3
+METRIC time=3 node=0 energy=87.5 alive=1 leader=2 neighbors=1 state=member
+METRIC time=3 node=1 energy=90.0 alive=1 leader=2 neighbors=2 state=member
+METRIC time=3 node=2 energy=13.0 alive=1 leader=2 neighbors=3 state=leader
+METRIC time=3 node=3 energy=90.0 alive=1 leader=2 neighbors=1 state=member
+METRIC time=3 node=4 energy=87.5 alive=1 leader=2 neighbors=1 state=member
+ENERGY_UPDATE time=3.5 node=0 energy=85.0 consumption=2.5
+ENERGY_UPDATE time=3.5 node=1 energy=88.0 consumption=2.0
+ENERGY_UPDATE time=3.5 node=2 energy=10.0 consumption=3.0
+NODE_FAILURE time=3.5 node=2 reason=energy_depleted energy=10.0
+LEADER_FAILURE time=3.5 node=2
+ENERGY_UPDATE time=3.5 node=3 energy=88.0 consumption=2.0
+ENERGY_UPDATE time=3.5 node=4 energy=85.0 consumption=2.5
+ENERGY_UPDATE time=4 node=0 energy=82.5 consumption=2.5
+ENERGY_UPDATE time=4 node=1 energy=86.0 consumption=2.0
+ENERGY_UPDATE time=4 node=3 energy=86.0 consumption=2.0
+ENERGY_UPDATE time=4 node=4 energy=82.5 consumption=2.5
+SWARM_NEIGHBORS time=4 node=0 neighbors=1 alive=1
+SWARM_NEIGHBORS time=4 node=1 neighbors=1 alive=1
+SWARM_NEIGHBORS time=4 node=2 neighbors=0 alive=0
+SWARM_NEIGHBORS time=4 node=3 neighbors=0 alive=1
+SWARM_NEIGHBORS time=4 node=4 neighbors=0 alive=1
+METRIC time=4 node=0 energy=82.5 alive=1 leader=2 neighbors=1 state=member
+METRIC time=4 node=1 energy=86.0 alive=1 leader=2 neighbors=1 state=member
+METRIC time=4 node=2 energy=10.0 alive=0 leader=2 neighbors=0 state=leader
+METRIC time=4 node=3 energy=86.0 alive=1 leader=2 neighbors=0 state=member
+METRIC time=4 node=4 energy=82.5 alive=1 leader=2 neighbors=0 state=member
+ENERGY_UPDATE time=4.5 node=0 energy=80.0 consumption=2.5
+ENERGY_UPDATE time=4.5 node=1 energy=84.0 consumption=2.0
+ENERGY_UPDATE time=4.5 node=3 energy=84.0 consumption=2.0
+ENERGY_UPDATE time=4.5 node=4 energy=80.0 consumption=2.5
+ENERGY_UPDATE time=5 node=0 energy=77.5 consumption=2.5
+ENERGY_UPDATE time=5 node=1 energy=82.0 consumption=2.0
+ENERGY_UPDATE time=5 node=3 energy=82.0 consumption=2.0
+ENERGY_UPDATE time=5 node=4 energy=77.5 consumption=2.5
+SWARM_NEIGHBORS time=5 node=0 neighbors=1 alive=1
+SWARM_NEIGHBORS time=5 node=1 neighbors=1 alive=1
+SWARM_NEIGHBORS time=5 node=2 neighbors=0 alive=0
+SWARM_NEIGHBORS time=5 node=3 neighbors=0 alive=1
+SWARM_NEIGHBORS time=5 node=4 neighbors=0 alive=1
+SWARM_ELECTION time=5 leader=1 score=1
+SWARM_LEADER_CHANGE time=5 old=2 new=1
+METRIC time=5 node=0 energy=77.5 alive=1 leader=1 neighbors=1 state=member
+METRIC time=5 node=1 energy=82.0 alive=1 leader=1 neighbors=1 state=leader
+METRIC time=5 node=2 energy=10.0 alive=0 leader=1 neighbors=0 state=failed
+METRIC time=5 node=3 energy=82.0 alive=1 leader=1 neighbors=0 state=member
+METRIC time=5 node=4 energy=77.5 alive=1 leader=1 neighbors=0 state=member
+ENERGY_UPDATE time=5.5 node=0 energy=75.0 consumption=2.5
+ENERGY_UPDATE time=5.5 node=1 energy=80.0 consumption=2.0
+ENERGY_UPDATE time=5.5 node=3 energy=80.0 consumption=2.0
+ENERGY_UPDATE time=5.5 node=4 energy=75.0 consumption=2.5
+ENERGY_UPDATE time=6 node=0 energy=72.5 consumption=2.5
+ENERGY_UPDATE time=6 node=1 energy=78.0 consumption=2.0
+ENERGY_UPDATE time=6 node=3 energy=78.0 consumption=2.0
+ENERGY_UPDATE time=6 node=4 energy=72.5 consumption=2.5
+SWARM_NEIGHBORS time=6 node=0 neighbors=1 alive=1
+SWARM_NEIGHBORS time=6 node=1 neighbors=1 alive=1
+SWARM_NEIGHBORS time=6 node=2 neighbors=0 alive=0
+SWARM_NEIGHBORS time=6 node=3 neighbors=0 alive=1
+SWARM_NEIGHBORS time=6 node=4 neighbors=0 alive=1
+SWARM_HEARTBEAT time=6 leader=1
+SWARM_MEMBER_UPDATE time=6 node=0 leader=1
+SWARM_MEMBER_UPDATE time=6 node=3 leader=1
+SWARM_MEMBER_UPDATE time=6 node=4 leader=1
+METRIC time=6 node=0 energy=72.5 alive=1 leader=1 neighbors=1 state=member
+METRIC time=6 node=1 energy=78.0 alive=1 leader=1 neighbors=1 state=leader
+METRIC time=6 node=2 energy=10.0 alive=0 leader=1 neighbors=0 state=failed
+METRIC time=6 node=3 energy=78.0 alive=1 leader=1 neighbors=0 state=member
+METRIC time=6 node=4 energy=72.5 alive=1 leader=1 neighbors=0 state=member
+ENERGY_UPDATE time=6.5 node=0 energy=70.0 consumption=2.5
+ENERGY_UPDATE time=6.5 node=1 energy=76.0 consumption=2.0
+ENERGY_UPDATE time=6.5 node=3 energy=76.0 consumption=2.0
+ENERGY_UPDATE time=6.5 node=4 energy=70.0 consumption=2.5
+ENERGY_UPDATE time=7 node=0 energy=67.5 consumption=2.5
+ENERGY_UPDATE time=7 node=1 energy=74.0 consumption=2.0
+ENERGY_UPDATE time=7 node=3 energy=74.0 consumption=2.0
+ENERGY_UPDATE time=7 node=4 energy=67.5 consumption=2.5
+SWARM_NEIGHBORS time=7 node=0 neighbors=1 alive=1
+SWARM_NEIGHBORS time=7 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=7 node=2 neighbors=0 alive=0
+SWARM_NEIGHBORS time=7 node=3 neighbors=1 alive=1
+SWARM_NEIGHBORS time=7 node=4 neighbors=0 alive=1
+SWARM_ELECTION time=7 leader=1 score=2
+METRIC time=7 node=0 energy=67.5 alive=1 leader=1 neighbors=1 state=member
+METRIC time=7 node=1 energy=74.0 alive=1 leader=1 neighbors=2 state=leader
+METRIC time=7 node=2 energy=10.0 alive=0 leader=1 neighbors=0 state=failed
+METRIC time=7 node=3 energy=74.0 alive=1 leader=1 neighbors=1 state=member
+METRIC time=7 node=4 energy=67.5 alive=1 leader=1 neighbors=0 state=member
+ENERGY_UPDATE time=7.5 node=0 energy=65.0 consumption=2.5
+ENERGY_UPDATE time=7.5 node=1 energy=72.0 consumption=2.0
+ENERGY_UPDATE time=7.5 node=3 energy=72.0 consumption=2.0
+ENERGY_UPDATE time=7.5 node=4 energy=65.0 consumption=2.5
+ENERGY_UPDATE time=8 node=0 energy=62.5 consumption=2.5
+ENERGY_UPDATE time=8 node=1 energy=70.0 consumption=2.0
+ENERGY_UPDATE time=8 node=3 energy=70.0 consumption=2.0
+ENERGY_UPDATE time=8 node=4 energy=62.5 consumption=2.5
+SWARM_NEIGHBORS time=8 node=0 neighbors=1 alive=1
+SWARM_NEIGHBORS time=8 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=8 node=2 neighbors=0 alive=0
+SWARM_NEIGHBORS time=8 node=3 neighbors=1 alive=1
+SWARM_NEIGHBORS time=8 node=4 neighbors=0 alive=1
+SWARM_HEARTBEAT time=8 leader=1
+SWARM_MEMBER_UPDATE time=8 node=0 leader=1
+SWARM_MEMBER_UPDATE time=8 node=3 leader=1
+SWARM_MEMBER_UPDATE time=8 node=4 leader=1
+METRIC time=8 node=0 energy=62.5 alive=1 leader=1 neighbors=1 state=member
+METRIC time=8 node=1 energy=70.0 alive=1 leader=1 neighbors=2 state=leader
+METRIC time=8 node=2 energy=10.0 alive=0 leader=1 neighbors=0 state=failed
+METRIC time=8 node=3 energy=70.0 alive=1 leader=1 neighbors=1 state=member
+METRIC time=8 node=4 energy=62.5 alive=1 leader=1 neighbors=0 state=member
+ENERGY_UPDATE time=8.5 node=0 energy=60.0 consumption=2.5
+ENERGY_UPDATE time=8.5 node=1 energy=68.0 consumption=2.0
+ENERGY_UPDATE time=8.5 node=3 energy=68.0 consumption=2.0
+ENERGY_UPDATE time=8.5 node=4 energy=60.0 consumption=2.5
+ENERGY_UPDATE time=9 node=0 energy=57.5 consumption=2.5
+ENERGY_UPDATE time=9 node=1 energy=66.0 consumption=2.0
+ENERGY_UPDATE time=9 node=3 energy=66.0 consumption=2.0
+ENERGY_UPDATE time=9 node=4 energy=57.5 consumption=2.5
+SWARM_NEIGHBORS time=9 node=0 neighbors=1 alive=1
+SWARM_NEIGHBORS time=9 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=9 node=2 neighbors=0 alive=0
+SWARM_NEIGHBORS time=9 node=3 neighbors=1 alive=1
+SWARM_NEIGHBORS time=9 node=4 neighbors=0 alive=1
+SWARM_ELECTION time=9 leader=1 score=2
+METRIC time=9 node=0 energy=57.5 alive=1 leader=1 neighbors=1 state=member
+METRIC time=9 node=1 energy=66.0 alive=1 leader=1 neighbors=2 state=leader
+METRIC time=9 node=2 energy=10.0 alive=0 leader=1 neighbors=0 state=failed
+METRIC time=9 node=3 energy=66.0 alive=1 leader=1 neighbors=1 state=member
+METRIC time=9 node=4 energy=57.5 alive=1 leader=1 neighbors=0 state=member
+ENERGY_UPDATE time=9.5 node=0 energy=55.0 consumption=2.5
+ENERGY_UPDATE time=9.5 node=1 energy=64.0 consumption=2.0
+ENERGY_UPDATE time=9.5 node=3 energy=64.0 consumption=2.0
+ENERGY_UPDATE time=9.5 node=4 energy=55.0 consumption=2.5
+ENERGY_UPDATE time=10 node=0 energy=52.5 consumption=2.5
+ENERGY_UPDATE time=10 node=1 energy=62.0 consumption=2.0
+ENERGY_UPDATE time=10 node=3 energy=62.0 consumption=2.0
+ENERGY_UPDATE time=10 node=4 energy=52.5 consumption=2.5
+SWARM_NEIGHBORS time=10 node=0 neighbors=2 alive=1
+SWARM_NEIGHBORS time=10 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=10 node=2 neighbors=0 alive=0
+SWARM_NEIGHBORS time=10 node=3 neighbors=1 alive=1
+SWARM_NEIGHBORS time=10 node=4 neighbors=1 alive=1
+SWARM_HEARTBEAT time=10 leader=1
+SWARM_MEMBER_UPDATE time=10 node=0 leader=1
+SWARM_MEMBER_UPDATE time=10 node=3 leader=1
+SWARM_MEMBER_UPDATE time=10 node=4 leader=1
+METRIC time=10 node=0 energy=52.5 alive=1 leader=1 neighbors=2 state=member
+METRIC time=10 node=1 energy=62.0 alive=1 leader=1 neighbors=2 state=leader
+METRIC time=10 node=2 energy=10.0 alive=0 leader=1 neighbors=0 state=failed
+METRIC time=10 node=3 energy=62.0 alive=1 leader=1 neighbors=1 state=member
+METRIC time=10 node=4 energy=52.5 alive=1 leader=1 neighbors=1 state=member
+ENERGY_UPDATE time=10.5 node=0 energy=50.0 consumption=2.5
+ENERGY_UPDATE time=10.5 node=1 energy=60.0 consumption=2.0
+ENERGY_UPDATE time=10.5 node=3 energy=60.0 consumption=2.0
+ENERGY_UPDATE time=10.5 node=4 energy=50.0 consumption=2.5
+ENERGY_UPDATE time=11 node=0 energy=47.5 consumption=2.5
+ENERGY_UPDATE time=11 node=1 energy=58.0 consumption=2.0
+ENERGY_UPDATE time=11 node=3 energy=58.0 consumption=2.0
+ENERGY_UPDATE time=11 node=4 energy=47.5 consumption=2.5
+SWARM_NEIGHBORS time=11 node=0 neighbors=2 alive=1
+SWARM_NEIGHBORS time=11 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=11 node=2 neighbors=0 alive=0
+SWARM_NEIGHBORS time=11 node=3 neighbors=1 alive=1
+SWARM_NEIGHBORS time=11 node=4 neighbors=1 alive=1
+SWARM_ELECTION time=11 leader=1 score=2
+METRIC time=11 node=0 energy=47.5 alive=1 leader=1 neighbors=2 state=member
+METRIC time=11 node=1 energy=58.0 alive=1 leader=1 neighbors=2 state=leader
+METRIC time=11 node=2 energy=10.0 alive=0 leader=1 neighbors=0 state=failed
+METRIC time=11 node=3 energy=58.0 alive=1 leader=1 neighbors=1 state=member
+METRIC time=11 node=4 energy=47.5 alive=1 leader=1 neighbors=1 state=member
+ENERGY_UPDATE time=11.5 node=0 energy=45.0 consumption=2.5
+ENERGY_UPDATE time=11.5 node=1 energy=56.0 consumption=2.0
+ENERGY_UPDATE time=11.5 node=3 energy=56.0 consumption=2.0
+ENERGY_UPDATE time=11.5 node=4 energy=45.0 consumption=2.5
+ENERGY_UPDATE time=12 node=0 energy=42.5 consumption=2.5
+ENERGY_UPDATE time=12 node=1 energy=54.0 consumption=2.0
+ENERGY_UPDATE time=12 node=3 energy=54.0 consumption=2.0
+ENERGY_UPDATE time=12 node=4 energy=42.5 consumption=2.5
+SWARM_NEIGHBORS time=12 node=0 neighbors=3 alive=1
+SWARM_NEIGHBORS time=12 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=12 node=2 neighbors=0 alive=0
+SWARM_NEIGHBORS time=12 node=3 neighbors=2 alive=1
+SWARM_NEIGHBORS time=12 node=4 neighbors=1 alive=1
+SWARM_HEARTBEAT time=12 leader=1
+SWARM_MEMBER_UPDATE time=12 node=0 leader=1
+SWARM_MEMBER_UPDATE time=12 node=3 leader=1
+SWARM_MEMBER_UPDATE time=12 node=4 leader=1
+METRIC time=12 node=0 energy=42.5 alive=1 leader=1 neighbors=3 state=member
+METRIC time=12 node=1 energy=54.0 alive=1 leader=1 neighbors=2 state=leader
+METRIC time=12 node=2 energy=10.0 alive=0 leader=1 neighbors=0 state=failed
+METRIC time=12 node=3 energy=54.0 alive=1 leader=1 neighbors=2 state=member
+METRIC time=12 node=4 energy=42.5 alive=1 leader=1 neighbors=1 state=member
+ENERGY_UPDATE time=12.5 node=0 energy=40.0 consumption=2.5
+ENERGY_UPDATE time=12.5 node=1 energy=52.0 consumption=2.0
+ENERGY_UPDATE time=12.5 node=3 energy=52.0 consumption=2.0
+ENERGY_UPDATE time=12.5 node=4 energy=40.0 consumption=2.5
+ENERGY_UPDATE time=13 node=0 energy=37.5 consumption=2.5
+ENERGY_UPDATE time=13 node=1 energy=50.0 consumption=2.0
+ENERGY_UPDATE time=13 node=3 energy=50.0 consumption=2.0
+ENERGY_UPDATE time=13 node=4 energy=37.5 consumption=2.5
+SWARM_NEIGHBORS time=13 node=0 neighbors=3 alive=1
+SWARM_NEIGHBORS time=13 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=13 node=2 neighbors=0 alive=0
+SWARM_NEIGHBORS time=13 node=3 neighbors=2 alive=1
+SWARM_NEIGHBORS time=13 node=4 neighbors=1 alive=1
+SWARM_ELECTION time=13 leader=0 score=3
+SWARM_LEADER_CHANGE time=13 old=1 new=0
+METRIC time=13 node=0 energy=37.5 alive=1 leader=0 neighbors=3 state=leader
+METRIC time=13 node=1 energy=50.0 alive=1 leader=0 neighbors=2 state=member
+METRIC time=13 node=2 energy=10.0 alive=0 leader=0 neighbors=0 state=failed
+METRIC time=13 node=3 energy=50.0 alive=1 leader=0 neighbors=2 state=member
+METRIC time=13 node=4 energy=37.5 alive=1 leader=0 neighbors=1 state=member
+NODE_RECOVERY time=13 node=2 energy=55.0
+SWARM_MEMBER_UPDATE time=13 node=2 action=rejoin
+ENERGY_UPDATE time=13.5 node=0 energy=35.0 consumption=2.5
+ENERGY_UPDATE time=13.5 node=1 energy=48.0 consumption=2.0
+ENERGY_UPDATE time=13.5 node=2 energy=52.0 consumption=3.0
+ENERGY_UPDATE time=13.5 node=3 energy=48.0 consumption=2.0
+ENERGY_UPDATE time=13.5 node=4 energy=35.0 consumption=2.5
+ENERGY_UPDATE time=14 node=0 energy=32.5 consumption=2.5
+ENERGY_UPDATE time=14 node=1 energy=46.0 consumption=2.0
+ENERGY_UPDATE time=14 node=2 energy=49.0 consumption=3.0
+ENERGY_UPDATE time=14 node=3 energy=46.0 consumption=2.0
+ENERGY_UPDATE time=14 node=4 energy=32.5 consumption=2.5
+SWARM_NEIGHBORS time=14 node=0 neighbors=3 alive=1
+SWARM_NEIGHBORS time=14 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=14 node=2 neighbors=0 alive=1
+SWARM_NEIGHBORS time=14 node=3 neighbors=2 alive=1
+SWARM_NEIGHBORS time=14 node=4 neighbors=1 alive=1
+SWARM_HEARTBEAT time=14 leader=0
+SWARM_MEMBER_UPDATE time=14 node=1 leader=0
+SWARM_MEMBER_UPDATE time=14 node=2 leader=0
+SWARM_MEMBER_UPDATE time=14 node=3 leader=0
+SWARM_MEMBER_UPDATE time=14 node=4 leader=0
+METRIC time=14 node=0 energy=32.5 alive=1 leader=0 neighbors=3 state=leader
+METRIC time=14 node=1 energy=46.0 alive=1 leader=0 neighbors=2 state=member
+METRIC time=14 node=2 energy=49.0 alive=1 leader=0 neighbors=0 state=member
+METRIC time=14 node=3 energy=46.0 alive=1 leader=0 neighbors=2 state=member
+METRIC time=14 node=4 energy=32.5 alive=1 leader=0 neighbors=1 state=member
+ENERGY_UPDATE time=14.5 node=0 energy=30.0 consumption=2.5
+ENERGY_UPDATE time=14.5 node=1 energy=44.0 consumption=2.0
+ENERGY_UPDATE time=14.5 node=2 energy=46.0 consumption=3.0
+ENERGY_UPDATE time=14.5 node=3 energy=44.0 consumption=2.0
+ENERGY_UPDATE time=14.5 node=4 energy=30.0 consumption=2.5
+ENERGY_UPDATE time=15 node=0 energy=27.5 consumption=2.5
+ENERGY_UPDATE time=15 node=1 energy=42.0 consumption=2.0
+ENERGY_UPDATE time=15 node=2 energy=43.0 consumption=3.0
+ENERGY_UPDATE time=15 node=3 energy=42.0 consumption=2.0
+ENERGY_UPDATE time=15 node=4 energy=27.5 consumption=2.5
+SWARM_NEIGHBORS time=15 node=0 neighbors=3 alive=1
+SWARM_NEIGHBORS time=15 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=15 node=2 neighbors=0 alive=1
+SWARM_NEIGHBORS time=15 node=3 neighbors=2 alive=1
+SWARM_NEIGHBORS time=15 node=4 neighbors=1 alive=1
+SWARM_ELECTION time=15 leader=0 score=3
+METRIC time=15 node=0 energy=27.5 alive=1 leader=0 neighbors=3 state=leader
+METRIC time=15 node=1 energy=42.0 alive=1 leader=0 neighbors=2 state=member
+METRIC time=15 node=2 energy=43.0 alive=1 leader=0 neighbors=0 state=member
+METRIC time=15 node=3 energy=42.0 alive=1 leader=0 neighbors=2 state=member
+METRIC time=15 node=4 energy=27.5 alive=1 leader=0 neighbors=1 state=member
+ENERGY_UPDATE time=15.5 node=0 energy=25.0 consumption=2.5
+ENERGY_UPDATE time=15.5 node=1 energy=40.0 consumption=2.0
+ENERGY_UPDATE time=15.5 node=2 energy=40.0 consumption=3.0
+ENERGY_UPDATE time=15.5 node=3 energy=40.0 consumption=2.0
+ENERGY_UPDATE time=15.5 node=4 energy=25.0 consumption=2.5
+ENERGY_UPDATE time=16 node=0 energy=22.5 consumption=2.5
+ENERGY_UPDATE time=16 node=1 energy=38.0 consumption=2.0
+ENERGY_UPDATE time=16 node=2 energy=37.0 consumption=3.0
+ENERGY_UPDATE time=16 node=3 energy=38.0 consumption=2.0
+ENERGY_UPDATE time=16 node=4 energy=22.5 consumption=2.5
+SWARM_NEIGHBORS time=16 node=0 neighbors=3 alive=1
+SWARM_NEIGHBORS time=16 node=1 neighbors=2 alive=1
+SWARM_NEIGHBORS time=16 node=2 neighbors=0 alive=1
+SWARM_NEIGHBORS time=16 node=3 neighbors=2 alive=1
+SWARM_NEIGHBORS time=16 node=4 neighbors=1 alive=1
+SWARM_HEARTBEAT time=16 leader=0
+SWARM_MEMBER_UPDATE time=16 node=1 leader=0
+SWARM_MEMBER_UPDATE time=16 node=2 leader=0
+SWARM_MEMBER_UPDATE time=16 node=3 leader=0
+SWARM_MEMBER_UPDATE time=16 node=4 leader=0
+METRIC time=16 node=0 energy=22.5 alive=1 leader=0 neighbors=3 state=leader
+METRIC time=16 node=1 energy=38.0 alive=1 leader=0 neighbors=2 state=member
+METRIC time=16 node=2 energy=37.0 alive=1 leader=0 neighbors=0 state=member
+METRIC time=16 node=3 energy=38.0 alive=1 leader=0 neighbors=2 state=member
+METRIC time=16 node=4 energy=22.5 alive=1 leader=0 neighbors=1 state=member
+ENERGY_UPDATE time=16.5 node=0 energy=20.0 consumption=2.5
+ENERGY_UPDATE time=16.5 node=1 energy=36.0 consumption=2.0
+ENERGY_UPDATE time=16.5 node=2 energy=34.0 consumption=3.0
+ENERGY_UPDATE time=16.5 node=3 energy=36.0 consumption=2.0
+ENERGY_UPDATE time=16.5 node=4 energy=20.0 consumption=2.5
+ENERGY_UPDATE time=17 node=0 energy=17.5 consumption=2.5
+ENERGY_UPDATE time=17 node=1 energy=34.0 consumption=2.0
+ENERGY_UPDATE time=17 node=2 energy=31.0 consumption=3.0
+ENERGY_UPDATE time=17 node=3 energy=34.0 consumption=2.0
+ENERGY_UPDATE time=17 node=4 energy=17.5 consumption=2.5
+SWARM_NEIGHBORS time=17 node=0 neighbors=2 alive=1
+SWARM_NEIGHBORS time=17 node=1 neighbors=1 alive=1
+SWARM_NEIGHBORS time=17 node=2 neighbors=0 alive=1
+SWARM_NEIGHBORS time=17 node=3 neighbors=2 alive=1
+SWARM_NEIGHBORS time=17 node=4 neighbors=1 alive=1
+SWARM_ELECTION time=17 leader=3 score=2
+SWARM_LEADER_CHANGE time=17 old=0 new=3
+METRIC time=17 node=0 energy=17.5 alive=1 leader=3 neighbors=2 state=member
+METRIC time=17 node=1 energy=34.0 alive=1 leader=3 neighbors=1 state=member
+METRIC time=17 node=2 energy=31.0 alive=1 leader=3 neighbors=0 state=member
+METRIC time=17 node=3 energy=34.0 alive=1 leader=3 neighbors=2 state=leader
+METRIC time=17 node=4 energy=17.5 alive=1 leader=3 neighbors=1 state=member
+ENERGY_UPDATE time=17.5 node=0 energy=15.0 consumption=2.5
+ENERGY_UPDATE time=17.5 node=1 energy=32.0 consumption=2.0
+ENERGY_UPDATE time=17.5 node=2 energy=28.0 consumption=3.0
+ENERGY_UPDATE time=17.5 node=3 energy=32.0 consumption=2.0
+ENERGY_UPDATE time=17.5 node=4 energy=15.0 consumption=2.5
+ENERGY_UPDATE time=18 node=0 energy=12.5 consumption=2.5
+ENERGY_UPDATE time=18 node=1 energy=30.0 consumption=2.0
+ENERGY_UPDATE time=18 node=2 energy=25.0 consumption=3.0
+ENERGY_UPDATE time=18 node=3 energy=30.0 consumption=2.0
+ENERGY_UPDATE time=18 node=4 energy=12.5 consumption=2.5
+SWARM_NEIGHBORS time=18 node=0 neighbors=2 alive=1
+SWARM_NEIGHBORS time=18 node=1 neighbors=1 alive=1
+SWARM_NEIGHBORS time=18 node=2 neighbors=0 alive=1
+SWARM_NEIGHBORS time=18 node=3 neighbors=2 alive=1
+SWARM_NEIGHBORS time=18 node=4 neighbors=1 alive=1
+SWARM_HEARTBEAT time=18 leader=3
+SWARM_MEMBER_UPDATE time=18 node=0 leader=3
+SWARM_MEMBER_UPDATE time=18 node=1 leader=3
+SWARM_MEMBER_UPDATE time=18 node=2 leader=3
+SWARM_MEMBER_UPDATE time=18 node=4 leader=3
+METRIC time=18 node=0 energy=12.5 alive=1 leader=3 neighbors=2 state=member
+METRIC time=18 node=1 energy=30.0 alive=1 leader=3 neighbors=1 state=member
+METRIC time=18 node=2 energy=25.0 alive=1 leader=3 neighbors=0 state=member
+METRIC time=18 node=3 energy=30.0 alive=1 leader=3 neighbors=2 state=leader
+METRIC time=18 node=4 energy=12.5 alive=1 leader=3 neighbors=1 state=member
+ENERGY_UPDATE time=18.5 node=0 energy=10.0 consumption=2.5
+NODE_FAILURE time=18.5 node=0 reason=energy_depleted energy=10.0
+ENERGY_UPDATE time=18.5 node=1 energy=28.0 consumption=2.0
+ENERGY_UPDATE time=18.5 node=2 energy=22.0 consumption=3.0
+ENERGY_UPDATE time=18.5 node=3 energy=28.0 consumption=2.0
+ENERGY_UPDATE time=18.5 node=4 energy=10.0 consumption=2.5
+NODE_FAILURE time=18.5 node=4 reason=energy_depleted energy=10.0
+ENERGY_UPDATE time=19 node=1 energy=26.0 consumption=2.0
+ENERGY_UPDATE time=19 node=2 energy=19.0 consumption=3.0
+ENERGY_UPDATE time=19 node=3 energy=26.0 consumption=2.0
+SWARM_ELECTION time=19 leader=3 score=2
+METRIC time=19 node=0 energy=10.0 alive=0 leader=3 neighbors=2 state=failed
+METRIC time=19 node=1 energy=26.0 alive=1 leader=3 neighbors=1 state=member
+METRIC time=19 node=2 energy=19.0 alive=1 leader=3 neighbors=0 state=member
+METRIC time=19 node=3 energy=26.0 alive=1 leader=3 neighbors=2 state=leader
+METRIC time=19 node=4 energy=10.0 alive=0 leader=3 neighbors=1 state=failed
+ENERGY_UPDATE time=19.5 node=1 energy=24.0 consumption=2.0
+ENERGY_UPDATE time=19.5 node=2 energy=16.0 consumption=3.0
+ENERGY_UPDATE time=19.5 node=3 energy=24.0 consumption=2.0
+# Simulation completed
+# Total elections: 9
+# Total leader changes: 3

@@ -1,0 +1,3 @@
+SWARM_ELECTION time=0 leader=4 score=2
+SWARM_ELECTION time=0 leader=2 score=5
+SWARM_ELECTION time=0 leader=-1 score=-1
